@@ -1,0 +1,6 @@
+# Скопируй этот файл как keys.txt и вставь свои ключи после "="
+# Бесплатный ключ: aistudio.google.com -> Get API key -> Create API key
+GEMINI_API_KEY=
+# Только для VOICE_MODE = "eleven" (твой голос), elevenlabs.io
+ELEVEN_API_KEY=
+ELEVEN_VOICE_ID=
