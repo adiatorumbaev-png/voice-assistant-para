@@ -23,12 +23,20 @@ td{padding:11px 16px;border-top:1px solid #cfc6b6;background:#f5f1e9;vertical-al
 .f{position:absolute;bottom:38px;left:89px;right:89px;display:flex;justify-content:space-between;font-family:"DejaVu Sans Mono",monospace;font-size:15px;color:#666}
 .dark .f{color:#bbb}
 .k{font-size:130px;font-weight:900;color:#b8381a;letter-spacing:-3px}
+.ph{width:300px;height:470px;border:3px solid #1b1a18;border-radius:30px;background:#fff;padding:20px 18px;position:relative;font-size:15px;overflow:hidden}
+.ph h4{font-size:12px;font-family:"DejaVu Sans Mono",monospace;letter-spacing:1px;color:#777;text-transform:uppercase;margin-bottom:10px}
+.ph .it{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #e3ddd0}
+.ph .bad{background:#fbe3dc;color:#b8381a;font-weight:700;padding:9px 8px;margin:0 -8px}
+.ph .cam{height:150px;background:#1b1a18;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.ph .cam i{display:block;width:170px;height:60px;border:2px solid #f2c12e;background:repeating-linear-gradient(90deg,#f2c12e 0 3px,transparent 3px 7px)}
+.ph .btn{background:#f2c12e;font-weight:700;text-align:center;padding:11px;border-radius:10px;margin-top:12px}
+.ph .big{font-size:42px;font-weight:900;color:#b8381a;margin:6px 0}
+.cap{font-family:"DejaVu Sans Mono",monospace;font-size:14px;color:#555;text-align:center;margin-top:10px}
 </style></head><body>
-
 <div class="s"><div class="tag"><b>INV</b>Монетизация идей · VIII сезон</div>
 <h1 class="big">Склад<br>в телефоне.</h1>
 <p style="font-size:26px;color:#444;max-width:850px;line-height:1.4">Приложение на базе 1С: сотрудник сканирует товар, владелец видит остатки и потери в тенге.</p>
-<div class="f"><span>Проект «Склад и пульт владельца»</span><span>Команда: [имена участников]</span></div></div>
+<div class="f"><span>Проект «Склад и пульт владельца»</span><span>Команда: Айтуар, Дима, Адият, Асылбек</span></div></div>
 
 <div class="s"><div class="tag"><b>01</b>Проблема и для кого</div>
 <h1>Склад считают на бумаге, а владелец узнаёт о потерях поздно</h1>
@@ -41,84 +49,93 @@ td{padding:11px 16px;border-top:1px solid #cfc6b6;background:#f5f1e9;vertical-al
 <div class="c"><small>Пользуется</small><h3>Сотрудник склада</h3><p>Сканирует вместо бумаги.</p></div>
 <div class="c"><small>Пользуется</small><h3>Бухгалтер</h3><p>Получает документ в 1С без перепечатки.</p></div></div>
 <p class="note">Начинаем с небольших магазинов и ИП, которые уже работают на 1С.</p>
-<div class="f"><span>Склад и пульт владельца</span><span>01 / 11</span></div></div>
+<div class="f"><span>Склад и пульт владельца</span><span>01 / 12</span></div></div></div></div>
 
-<div class="s"><div class="tag"><b>02</b>Как решают сегодня</div>
-<h1>Наше отличие: связка «склад + владелец» на уже имеющейся 1С</h1>
+<div class="s"><div class="tag"><b>02</b>Рынок</div>
+<h1>Аудитория большая, а потери в рознице измеряются процентами оборота</h1>
+<div class="row">
+<div class="c y"><small>Казахстан · МСП</small><div style="font-size:60px;font-weight:900">2,1 млн</div><p>действующих субъектов малого и среднего бизнеса на 1 апреля 2025 (Бюро нацстатистики)</p></div>
+<div class="c"><small>Рынок 1С</small><div style="font-size:60px;font-weight:900">5 000+</div><p>компаний сопровождает один только партнёр 1С — 1CBIT (по данным компании)</p></div>
+<div class="c"><small>Потери</small><div style="font-size:60px;font-weight:900" class="red">1,6%</div><p>средняя недостача от продаж в рознице США, 2022 (отчёт NRF); ориентир, не данные по Казахстану</p></div></div>
+<div class="bar">Пример: оборот магазина 10 млн ₸ в месяц × 1,6% = 160 000 ₸ потерь. Допущение для иллюстрации.</div>
+<p class="note" style="font-size:16px;color:#666">Сколько МСП работает на 1С, нигде не опубликовано. Уточним у 1С:Казахстан и партнёров.</p>
+<div class="f"><span>Склад и пульт владельца</span><span>02 / 12</span></div></div>
+<div class="s"><div class="tag"><b>03</b>Как решают сегодня</div>
+<h1>Наше отличие: остаться на 1С и дать владельцу потери в тенге</h1>
 <table><tr><th>Решение</th><th>Что не так</th><th>У нас</th></tr>
 <tr><td><b>Бумага, Excel</b></td><td>Долго, сверка вручную</td><td class="y">Скан, документ в 1С создаётся сам</td></tr>
 <tr><td><b>Терминал со сканером</b></td><td>Нужно покупать оборудование</td><td class="y">Обычный телефон</td></tr>
-<tr><td><b>Клеверенс, SmallSmarty, 1С Кладовщик</b></td><td>Складские операции; акцент на работе кладовщика</td><td class="y">Экран владельца: потери в ₸, уведомления, бесплатный старт</td></tr>
-<tr><td><b>МойСклад</b></td><td>Другая система вместо 1С</td><td class="y">Работаем с имеющейся базой 1С</td></tr></table>
-<p class="note" style="font-size:16px;color:#666">Список по поиску на 19.11.2026, не полный. Детальное сравнение функций — следующий шаг.</p>
-<div class="f"><span>Склад и пульт владельца</span><span>02 / 11</span></div></div>
-
-<div class="s dark"><div class="tag"><b>03</b>Решение</div>
+<tr><td><b>Клеверенс «Склад 15»</b></td><td>Лицензия на каждое устройство, от ~1 880 ₽ за 3 месяца; упор на работу склада</td><td class="y">Бесплатный старт, экран владельца с потерями в ₸</td></tr>
+<tr><td><b>МойСклад</b></td><td>Своя система вместо 1С; отчёты владельцу есть, оплата в тенге, для микро-ИП есть бесплатный режим</td><td class="y">Для тех, кто остаётся на 1С и не хочет переезжать</td></tr></table>
+<p class="note" style="font-size:16px;color:#666">Данные с сайтов Клеверенс и МойСклад. SmallSmarty и 1С Кладовщик ещё сравниваем. Точные тарифы МойСклад в тенге уточним.</p>
+<div class="f"><span>Склад и пульт владельца</span><span>03 / 12</span></div></div>
+<div class="s dark"><div class="tag"><b>04</b>Решение</div>
 <h1>Одно приложение, два экрана, пять шагов</h1>
 <div class="row"><div class="c"><small>Экран 1</small><h3>Сотрудник склада</h3><ul><li>Сканирует код камерой</li><li>Вводит количество</li><li>Сразу видит расхождение с 1С</li></ul></div>
 <div class="c"><small>Экран 2</small><h3>Владелец</h3><ul><li>Остатки по ключевым товарам</li><li>Расхождения в тенге</li><li>Уведомления: товар заканчивается</li></ul></div></div>
 <div class="row" style="margin-top:20px">
 <div class="c"><small>01</small><h3>Скан</h3></div><div class="c"><small>02</small><h3>Сверка с 1С</h3></div><div class="c"><small>03</small><h3>Документ в 1С</h3></div><div class="c"><small>04</small><h3>Экран владельца</h3></div><div class="c y"><small>05</small><h3>Уведомление</h3></div></div>
 <p class="note">Сотруднику ничего не перепечатывать, владельцу не заходить в 1С.</p>
-<div class="f"><span>Склад и пульт владельца</span><span>03 / 11</span></div></div>
+<div class="f"><span>Склад и пульт владельца</span><span>04 / 12</span></div></div></div></div>
 
-<div class="s" style="background:#e2d9c8"><div class="tag"><b>04</b>Пример</div>
-<h1>Что видит владелец после пересчёта</h1>
-<div class="row" style="align-items:center;gap:50px"><div class="c" style="flex:0 0 470px"><small>Кофе, 250 г</small>
-<table style="font-size:21px"><tr><td style="background:none;border:0">В 1С</td><td style="background:none;border:0;text-align:right"><b>20 шт.</b></td></tr><tr><td style="background:none">Насчитали</td><td style="background:none;text-align:right"><b>17 шт.</b></td></tr><tr><td style="background:none">Себестоимость</td><td style="background:none;text-align:right"><b>1 500 ₸</b></td></tr></table></div>
-<div><div class="k">−4 500 ₸</div><p style="font-size:21px;margin-top:10px;max-width:520px;line-height:1.4">Недостача 3 пачки в деньгах (по себестоимости) и уведомление сразу после инвентаризации.</p></div></div>
-<div class="f"><span>Склад и пульт владельца</span><span>04 / 11</span></div></div>
-
-<div class="s"><div class="tag"><b>05</b>Первая версия</div>
+<div class="s" style="padding-top:60px"><div class="tag"><b>05</b>Как выглядит</div>
+<h1 style="font-size:36px;margin:16px 0 18px">Три экрана: скан, сверка, экран владельца</h1>
+<div class="row" style="gap:50px;justify-content:center">
+<div><div class="ph"><h4>Сотрудник · скан</h4><div class="cam"><i></i></div><div class="it"><span>Кофе, 250 г</span><b>в 1С: 20</b></div><div class="it"><span>Факт, шт.</span><b>17</b></div><div class="btn">Следующий товар</div></div><div class="cap">1. Скан и ввод</div></div>
+<div><div class="ph"><h4>Сотрудник · сверка</h4><div class="it"><span>Чай чёрный</span><b>12 / 12</b></div><div class="it bad"><span>Кофе, 250 г</span><b>17 / 20</b></div><div class="it"><span>Сахар, 1 кг</span><b>30 / 30</b></div><div class="btn">Записать в 1С</div></div><div class="cap">2. Расхождение подсвечено</div></div>
+<div><div class="ph"><h4>Владелец · склад</h4><div style="color:#777">Недостача после инвентаризации</div><div class="big">−4 500 ₸</div><div class="it"><span>Кофе, 250 г</span><b>−3 шт.</b></div><div class="it"><span>Проводил</span><b>Сотрудник 1</b></div><div class="it"><span>Заканчивается</span><b class="red">Сахар</b></div></div><div class="cap">3. Потери в тенге (по себестоимости)</div></div>
+</div>
+<div class="f"><span>Склад и пульт владельца</span><span>05 / 12</span></div></div>
+<div class="s"><div class="tag"><b>06</b>Первая версия</div>
 <h1>Что войдёт и в каком порядке</h1>
 <div class="row"><div class="c y"><small>Обязательно</small><ul><li>Вход и выбор роли</li><li>Остатки из 1С</li><li>Сканирование кодов</li><li>Подсветка расхождений</li><li>Документ сразу в 1С</li><li>Экран владельца: остатки и расхождения в ₸</li></ul></div>
 <div class="c"><small>Важно</small><ul><li>Уведомления: заканчивается, недостача</li><li>История инвентаризаций</li><li>Задания по зонам склада</li></ul></div>
 <div class="c"><small>Желательно</small><ul><li>Выручка за день</li><li>Тарифы в приложении</li><li>Работа без интернета</li></ul></div></div>
-<div class="f"><span>Склад и пульт владельца</span><span>05 / 11</span></div></div>
+<div class="f"><span>Склад и пульт владельца</span><span>06 / 12</span></div></div></div></div>
 
-<div class="s"><div class="tag"><b>06</b>Связь с 1С</div>
+<div class="s"><div class="tag"><b>07</b>Связь с 1С</div>
 <h1>Работаем с той 1С, которая уже есть</h1>
 <div class="row"><div class="c"><small>Телефон</small><h3>Приложение</h3><p>Экраны сотрудника и владельца</p></div>
 <div class="c"><small>Сервер</small><h3>Посредник</h3><p>Проверка порогов, push через Firebase</p></div>
 <div class="c y"><small>Связь</small><h3>HTTP-сервис или OData</h3><p>Чтение остатков, запись документа</p></div>
 <div class="c"><small>Учёт</small><h3>База 1С клиента</h3><p>Товары, остатки, документы</p></div></div>
 <div class="c" style="margin-top:20px"><small>Главный риск</small><p>У малого бизнеса 1С часто стоит локально. Для HTTP-сервиса её нужно опубликовать наружу или настроить VPN. Решаем так: начинаем с облачной 1С, подключение делает партнёр 1С, настройка самим пользователем — позже.</p></div>
-<div class="f"><span>Склад и пульт владельца</span><span>06 / 11</span></div></div>
+<div class="f"><span>Склад и пульт владельца</span><span>07 / 12</span></div></div></div></div>
 
-<div class="s dark"><div class="tag"><b>07</b>Деньги</div>
+<div class="s dark"><div class="tag"><b>08</b>Деньги</div>
 <h1>Как мы зарабатываем</h1>
 <div class="row"><div class="c"><small>Старт · бесплатно</small><ul><li>1 сотрудник, сканирование</li><li>Запись документа в 1С</li><li>Итог первой инвентаризации в ₸: владелец видит, сколько потерял</li></ul></div>
 <div class="c y"><small>Каждый месяц · подписка</small><ul><li>Несколько сотрудников</li><li>Экран владельца и история</li><li>Уведомления на телефон</li></ul></div></div>
-<p class="note">Платит владелец за то, что видит потери в деньгах и постоянно. Цену подписки задаём по итогам тестового запуска.</p>
-<div class="f"><span>Склад и пульт владельца</span><span>07 / 11</span></div></div>
+<p class="note">Платит владелец за то, что видит потери в деньгах и постоянно. Цены пока нет, задаём по итогам тестового запуска. Ориентир: Клеверенс берёт от ~1 880 ₽ за 3 месяца за одно устройство.</p>
+<div class="f"><span>Склад и пульт владельца</span><span>08 / 12</span></div></div></div></div>
 
-<div class="s"><div class="tag"><b>08</b>Клиенты</div>
+<div class="s"><div class="tag"><b>09</b>Клиенты</div>
 <h1>Где находим клиентов и как ведём до оплаты</h1>
 <div class="row"><div class="c y"><small>Главный канал</small><h3>Партнёры 1С</h3><p>Предлагают приложение клиентам и помогают подключить.</p></div>
 <div class="c"><small>Напрямую</small><h3>Владельцы магазинов</h3><p>Показываем приложение на месте.</p></div>
 <div class="c"><small>Сами</small><h3>Магазины приложений</h3><p>Находят и скачивают.</p></div></div>
 <div class="bar">Нашёл → подключил 1С → бесплатная инвентаризация → сумма потерь в ₸ → подписка</div>
-<div class="f"><span>Склад и пульт владельца</span><span>08 / 11</span></div></div>
+<div class="f"><span>Склад и пульт владельца</span><span>09 / 12</span></div></div></div></div>
 
-<div class="s"><div class="tag"><b>09</b>Метрики</div>
+<div class="s"><div class="tag"><b>10</b>Метрики</div>
 <h1>Что мерим</h1>
 <div class="row"><div class="c"><small>Приняли</small><ul><li>Подключённые базы 1С</li><li>Доля сотрудников с инвентаризацией</li></ul></div>
 <div class="c"><small>Пользуются</small><ul><li>Инвентаризации и позиции в месяц</li><li>Доля дошедших до записи в 1С</li><li>Открытия экрана владельца</li></ul></div>
 <div class="c"><small>Ценность</small><ul><li>Сумма найденных расхождений, ₸</li><li>Время инвентаризации до и после</li></ul></div>
 <div class="c y"><small>Деньги</small><ul><li>Платящие клиенты</li><li>Переход с бесплатного</li><li>Отток, цена привлечения</li></ul></div></div>
 <p class="note">Целевые значения задаём после тестового запуска.</p>
-<div class="f"><span>Склад и пульт владельца</span><span>09 / 11</span></div></div>
+<div class="f"><span>Склад и пульт владельца</span><span>10 / 12</span></div></div></div></div>
 
-<div class="s"><div class="tag"><b>10</b>Бюджет и риски</div>
+<div class="s"><div class="tag"><b>11</b>Бюджет и риски</div>
 <h1>Сначала проверяем спрос, потом выходим на рынок</h1>
 <div class="row"><div class="c"><small>1 · Разработка</small><p>Время команды, тестовая база 1С, телефоны.</p></div>
 <div class="c"><small>2 · Тестовый запуск</small><p>Сервер уведомлений, публикация в магазинах, клиенты-добровольцы.</p></div>
 <div class="c"><small>3 · Выход на рынок</small><p>Партнёры 1С, продвижение, поддержка.</p></div></div>
 <div class="c" style="margin-top:20px"><small>Худший сценарий</small><p>Не готовы платить или подключение к 1С слишком сложное. Потеряем время команды, поэтому деньги тратим только после теста. Суммы по этапам посчитаем, когда выберем серверную часть и способ публикации.</p></div>
-<div class="f"><span>Склад и пульт владельца</span><span>10 / 11</span></div></div>
+<div class="f"><span>Склад и пульт владельца</span><span>11 / 12</span></div></div></div></div>
 
-<div class="s y"><div class="tag"><b style="background:#1b1a18;color:#f2c12e">11</b>Итог</div>
+<div class="s y"><div class="tag"><b style="background:#1b1a18;color:#f2c12e">12</b>Итог</div>
 <h1 class="big" style="margin-top:130px">Склад в телефоне.<br>Потери — в тенге.</h1>
 <p style="font-size:26px">Спасибо! Готовы ответить на вопросы.</p>
-<div class="f" style="color:#3a3320"><span>Склад и пульт владельца</span><span>11 / 11</span></div></div>
+<div class="f" style="color:#3a3320"><span>Склад и пульт владельца</span><span>12 / 12</span></div></div></div></div>
 </body></html>
